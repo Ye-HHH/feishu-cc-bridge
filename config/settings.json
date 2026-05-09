@@ -1,0 +1,9 @@
+{
+  "user_open_id": "ou_e646f06652f53ab6defd1109a83f9d10",
+  "model": "claude-sonnet-4-6",
+  "event_key": "im.message.receive_v1",
+  "max_context_messages": 20,
+  "max_tool_rounds": 10,
+  "tool_timeout_seconds": 120,
+  "log_level": "INFO"
+}
